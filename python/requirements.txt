@@ -1,0 +1,32 @@
+# Voice Changer Python Dependencies
+# Supports both OpenVoice and RVC backends
+
+# Core dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.23.0
+scipy>=1.10.0
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Coqui TTS with OpenVoice (Primary backend)
+# Includes voice conversion models
+coqui-tts>=0.25.0
+
+# RVC dependencies (Optional - for RVC backend)
+faiss-cpu>=1.7.4
+praat-parselmouth>=0.4.3
+pyworld>=0.3.4
+torchcrepe>=0.0.20
+
+# Audio/Video processing
+ffmpeg-python>=0.2.0
+pydub>=0.25.1
+
+# CLI utilities
+tqdm>=4.65.0
+
+# Note: FFmpeg must be installed separately on your system
+# Windows: Download from https://ffmpeg.org/download.html and add to PATH
+# Mac: brew install ffmpeg
+# Linux: sudo apt install ffmpeg
